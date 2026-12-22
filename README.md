@@ -5,7 +5,7 @@
 
 This repository contains **Explanation Navigator**, an conversational XAI prototype designed to address **out-of-scope interpretations** of AI explanations.
 
-The system is introduced in our research paper, [*Explanation Navigator: Rectifying Out-of-Scope Human Interpretations of Leaky AI Explanations through Conversational Guidance*](https://arxiv.org/abs/2609.22707).
+The system is presented in our CHI 2027 paper, [*Explanation Navigator: Recognising Out-of-Scope Human Interpretations of Leaky AI Explanations through Conversational Guidance*](https://arxiv.org/abs/2609.22707).
 
 In this work, we introduce the notion of **leaky AI explanations**: AI explanations abstract away details of how they are constructed, yet these hidden properties constrain what can be correctly inferred from them. As a result, correctly interpreting an explanation may require knowledge that the explanation itself does not expose. Explanation Navigator is designed to address out-of-scope interpretations that arise from leaky explanations by providing conversational guidance, including disclosure of an explanation’s scope and navigation to complementary explanations when needed.
 
@@ -112,10 +112,13 @@ http://localhost:5173
 If you find this work useful or interesting, please consider citing our work:
 
 ```bibtex
-@article{explanationnavigator,
-    title={Explanation Navigator: Rectifying Out-of-Scope Human Interpretations of Leaky AI Explanations through Conversational Guidance}, 
+@inproceedings{explanationnavigator,
+    title={Explanation Navigator: Recognising Out-of-Scope Human Interpretations of Leaky AI Explanations through Conversational Guidance}, 
     author={Yueqing Xuan and Kacper Sokol and Danula Hettiachchi},
-    year={2026},
-    journal={arXiv preprint arXiv:2609.22707}
+    year={2027},
+    booktitle={Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    doi = {10.1145/3856830.3876381} 
 }
 ```
